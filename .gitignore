@@ -3,3 +3,6 @@
 
 # To ignore database backup DIRECTORY (this i suppose depends on the strategy)
 backups/
+
+# macOS
+.DS_Store
